@@ -1,1 +1,1 @@
-Full DSA Syllabu
+Full DSA Syllabus.
